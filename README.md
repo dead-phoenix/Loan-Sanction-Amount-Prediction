@@ -1,4 +1,4 @@
-# FIT5149 Assessment 1 — Soft Hurdle Model (Team 11)
+# Loan Sanction Amount Prediction
 
 Two-stage soft-hurdle model that predicts `sanctioned_amount_aud` for loan applications. Built for Monash FIT5149 Assessment 1 (Kaggle-style prediction task).
 
